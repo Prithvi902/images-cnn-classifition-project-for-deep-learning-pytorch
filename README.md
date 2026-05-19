@@ -1,9 +1,7 @@
 ﻿# images-cnn-classifition-project-for-deep-learning-pytorch.
 -------------------------
 End-to-end deep learning project that classifies images using a Convolutional Neural Network built from scratch with PyTorch.
-
-1. Problem Statement
-Manual image classification doesn’t scale. For e-commerce, medical, or surveillance use-cases, we need an automated system that can look at raw pixels and predict the correct category. This project solves that using CNNs trained from scratch.
+ 
 
 2. Tech Stack & Dependencies
 
@@ -16,19 +14,14 @@ Manual image classification doesn’t scale. For e-commerce, medical, or surveil
 | **Plotting** | `matplotlib`, `seaborn` |
 | **Metrics** | `scikit-learn` |
 | **Progress Bars** | `tqdm` |
-| **Web Demo** | `streamlit` |
 
-Install all: `pip install -r requirements.txt`
-
-`requirements.txt`
+requirements.txt
 torch
 torchvision
 numpy
 matplotlib
 scikit-learn
 seaborn
-streamlit
-tqdm
 
 3. Solution Plan & Strategy
 
